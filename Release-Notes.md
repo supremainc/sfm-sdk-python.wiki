@@ -1,4 +1,4 @@
-## Release Notes
+### v0.0.50
 
 - Bug fixed. ( https://github.com/supremainc/sfm-sdk-python/issues/1 )
 
