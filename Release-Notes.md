@@ -1,6 +1,6 @@
 ### v0.0.161
 - Some examples have been added.
-- Issue #3 has been resolved.
+- Issue [#3](/supremainc/sfm-sdk-python/issues/3) has been resolved.
 
 ### v0.0.50
 
